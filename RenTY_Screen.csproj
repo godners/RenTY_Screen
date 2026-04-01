@@ -26,8 +26,8 @@
     <ProductName>RenTY Screen</ProductName>
     <PublisherName>RenTY Code</PublisherName>
     <SuiteName>RenTY Code</SuiteName>
-    <ApplicationRevision>1</ApplicationRevision>
-    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <PublishWizardCompleted>true</PublishWizardCompleted>
     <BootstrapperEnabled>true</BootstrapperEnabled>
@@ -98,6 +98,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+    <None Include="README.md" />
     <None Include="RenTY_Screen_TemporaryKey.pfx" />
   </ItemGroup>
   <ItemGroup>
